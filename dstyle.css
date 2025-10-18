@@ -264,7 +264,7 @@ body {
 
 /*الصفحه الرابعه fly/*
 
-/* ✈️ جدول الوجهات */
+/*  جدول الوجهات */
 .custom-table {
     border-collapse: collapse;
     width: 100%;
@@ -293,7 +293,7 @@ body {
     font-weight: bold;
 }
 
-/* 🖼️ معرض الصور */
+/*  معرض الصور */
 .gallery {
     display: flex;
     justify-content: center;
